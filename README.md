@@ -1,63 +1,59 @@
-# 👋 Hi, I'm ABUGU COLLINS
+# 👋 Hi, I'm Abugu Collins
 
-🚀 **Full-Stack Software Engineer | Multi-Chain Engineer | dApp Architect**
+🚀 **Full-Stack Software Engineer | Web, Mobile & Multi-Chain Development**
 
-I build secure, scalable, and high-performance blockchain applications across Solana, EVM networks, and Tron. My focus is on creating seamless user experiences powered by robust smart contract interactions and optimized backend systems.
+I build web applications, mobile apps, backend services, and decentralized applications across Solana, EVM networks, and Tron. My work includes wallet integrations, on-chain dashboards, token tooling, and blockchain automation.
 
 ---
 
 ## 🧠 About Me
 
-I'm a software engineer specializing in multi-chain development, modern frontend engineering, and blockchain automation systems. I design and ship both web2 native and decentralized applications that are production-ready, performance-optimized, and secure.
+I work across the stack, from responsive interfaces and mobile apps to APIs, transaction signing, and smart contract integrations. I focus on making complex workflows easy to use and keeping the systems behind them reliable.
+
+I'm currently building mobile apps with **Flutter and Dart** and working with **.NET and C#** for backend development.
 
 ---
 
 ## 💎 Core Specialties
 
-### ⚛️ Frontend & Application Development
+### ⚛️ Web Development
 
-* React
-* Next JS
-* React Native
-* Vite
-* TypeScript
-* JavaScript (ES6+)
-* HTML5 / CSS3
-* Performance Optimization & Code Obfuscation
+- React, Next.js, and Vite
+- TypeScript, JavaScript (ES6+), HTML5, and CSS3
+- Frontend performance, module bundling, build optimization, and code obfuscation
 
-### 🟩 Backend & Infrastructure
+### 📱 Mobile Development
 
-* Node.js
-* REST APIs
-* RPC Integrations
-* Transaction Serialization
-* Module Bundling & Build Optimization
+- Flutter and Dart
+- React Native
+
+### 🛠️ Backend & Infrastructure
+
+- .NET and C#
+- Node.js and REST APIs
+- Blockchain RPC integrations and transaction serialization
 
 ### 🔗 Blockchain & Web3
 
-#### 🟣 Solana Ecosystem
+#### 🟣 Solana
 
-* @solana/web3.js
-* SPL Tokens
-* Wallet Integrations (Phantom, Solflare)
-* Serialized Transaction Signing
-* Token Transfers & Fee Logic
-* On-chain Portfolio Tracking
+- `@solana/web3.js` and SPL token integrations
+- Wallet integrations with Phantom and Solflare
+- Serialized transaction signing, token transfers, and fee logic
+- On-chain portfolio tracking
 
-#### 🔵 EVM Ecosystem
+#### 🔵 EVM
 
-* ethers.js
-* Smart Contract Interaction
-* ERC-20 / ERC-721 Integrations
-* Multi-network Support (Ethereum, BSC, Polygon, etc.)
-* Gas Optimization Strategies
+- ethers.js and smart contract reads and writes
+- ERC-20 and ERC-721 integrations
+- Multi-network support across Ethereum, BNB Smart Chain, and Polygon
+- Gas optimization
 
-#### 🔴 Tron Ecosystem
+#### 🔴 Tron
 
-* TronWeb
-* TRC-20 Token Integrations
-* Wallet & Transaction Signing
-* Energy & Bandwidth Optimization
+- TronWeb and TRC-20 token integrations
+- Wallet integration and transaction signing
+- Energy and bandwidth optimization
 
 ---
 
@@ -65,80 +61,59 @@ I'm a software engineer specializing in multi-chain development, modern frontend
 
 ### 🔹 Multi-Chain Portfolio Tracker
 
-Built a real-time crypto portfolio system that:
+Built a real-time portfolio tracker that fetches assets across Solana and EVM networks.
 
-* Fetches assets across Solana and EVM chains
-* Calculates live USD values
-* Filters token categories dynamically
-* Optimizes RPC calls for performance and reliability
+- Calculates live USD values for tracked assets.
+- Lets users filter assets by token category.
+- Optimizes RPC calls for speed and reliability.
 
----
+### 🔹 Automated SPL Token Distribution Engine
 
-### 🔹 Automated SPL & Token Distribution Engine
+Built a transaction workflow that distributes balances based on percentage allocations.
 
-Engineered transaction logic to:
-
-* Split wallet balances based on percentage logic
-* Serialize and sign transactions programmatically
-* Automate token transfers
-* Implement secure fee distribution mechanisms
-
----
+- Serializes and signs transactions programmatically.
+- Automates SPL token transfers and applies fee distribution rules.
 
 ### 🔹 EVM Smart Contract Dashboard
 
-Developed a Web3 dashboard using ethers.js that:
+Developed a dashboard with ethers.js for interacting with smart contracts across multiple EVM networks.
 
-* Connects to multiple EVM networks
-* Reads & writes smart contract data
-* Handles transaction confirmations
-* Provides real-time blockchain feedback to users
-
----
+- Reads and writes smart contract data.
+- Tracks transaction confirmations and shows status updates as they happen.
 
 ### 🔹 Tron Trading & Automation Integrations
 
-Integrated TronWeb into automated systems including:
+Integrated TronWeb into trading and automation workflows.
 
-* TRC-20 token transfers
-* Energy-efficient transaction batching
-* Telegram trading/sniper bot blockchain logic
+- Handles TRC-20 token transfers.
+- Batches transactions to reduce energy use.
+- Connects Telegram trading bots to Tron transaction workflows.
 
 ---
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=NovaDev5\&show_icons=true\&theme=radical)
+![GitHub stats for NovaDev5](https://github-readme-stats.vercel.app/api?username=NovaDev5&show_icons=true&theme=radical)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NovaDev5\&layout=compact\&theme=radical)
+![Top languages for NovaDev5](https://github-readme-stats.vercel.app/api/top-langs/?username=NovaDev5&layout=compact&theme=radical)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=NovaDev5\&theme=radical)
+![GitHub contribution streak for NovaDev5](https://streak-stats.demolab.com?user=NovaDev5&theme=radical)
 
 ---
 
 ## 🌍 Portfolio
 
-🔗 **Live Portfolio Website**
-[https://novadev.sbs](https://novadev.sbs)
+[Visit my portfolio](https://novadev.business)
 
 ---
 
 ## 🤝 Let’s Build
 
-If you're building:
+I'm open to software engineering roles and project collaborations. I can help with:
 
-* A Solana dApp
-* An EVM-based DeFi platform
-* A Tron trading system
-* A token launch platform
-* A multi-chain dashboard
-* A Web3 automation bot
-* A Web3 Telegram bot
-* A Web3 Discord bot
-* Ans a wide varieties of web3 implemented platforms, scripts, tools and bots
+- Web and mobile applications, backend services, and API integrations
+- Solana dApps, EVM DeFi platforms, and token launch tools
+- Multi-chain dashboards, Tron trading integrations, and on-chain automation
+- Telegram and Discord bots, custom scripts, and workflow tools
 
-Let’s connect and build scalable blockchain solutions.
-
----
-
-⭐ Always building. Always shipping. Always on-chain.
+[Email me](mailto:novadev7171@gmail.com)
